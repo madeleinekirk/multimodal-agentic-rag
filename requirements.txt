@@ -1,0 +1,15 @@
+# Core
+torch>=2.0
+torchvision>=0.15
+numpy
+pillow
+matplotlib
+
+# CLIP (OpenAI) and its dependencies
+ftfy
+regex
+tqdm
+git+https://github.com/openai/CLIP.git
+
+# BLIP captioning
+transformers>=4.40

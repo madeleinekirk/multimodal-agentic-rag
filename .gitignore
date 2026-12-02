@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Data and model weights (not tracked; see README for how to supply images)
+data/
+images/
+multimodal_rag_images/
+*.jpg
+*.jpeg
+!assets/*.jpg
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
